@@ -1,0 +1,16 @@
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Output CSV files
+*.csv
+
+# Local server wheel
+*.whl
+
+# macOS
+.DS_Store
+/items_async.csv
